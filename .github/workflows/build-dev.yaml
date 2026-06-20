@@ -48,8 +48,8 @@ jobs:
             -t ghcr.io/chankhaingmarshwe/payment-service:${{ steps.tag-version.outputs.version }} \
             .
 
-      - name: Push Docker Image
-        run: docker push ghcr.io/zawthanoo/payment-service:${{ steps.tag-version.outputs.version }}
+      # - name: Push Docker Image
+      #   run: docker push ghcr.io/zawthanoo/payment-service:${{ steps.tag-version.outputs.version }}
 
       # - name: Checkout Kustomize chart Repository
       #   uses: actions/checkout@v4
